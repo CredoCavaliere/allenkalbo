@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Allen Kalbo | Hall of Bald Legends</title>
+  <title>ALLEN KALBO ALLEN KALBO</title>
   <style>
     * {
       box-sizing: border-box;
@@ -12,7 +12,7 @@
     }
 
     body {
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      font-family: 'Arial Black', Impact, sans-serif;
       background: radial-gradient(circle at top, #2c2c34, #121216);
       color: #ffffff;
       text-align: center;
@@ -21,197 +21,90 @@
     }
 
     header {
-      max-width: 700px;
+      max-width: 1100px;
       margin: 0 auto 40px;
     }
 
     h1 {
-      font-size: 2.8rem;
+      font-size: clamp(2.8rem, 7vw, 5.5rem);
       color: #ffd700;
-      text-shadow: 0 0 15px rgba(255, 215, 0, 0.4);
-      margin-bottom: 10px;
-    }
-
-    p.subtitle {
-      font-size: 1.2rem;
-      color: #cccccc;
-      margin-bottom: 25px;
-    }
-
-    .shine-btn {
-      background: linear-gradient(135deg, #ffd700, #ffaa00);
-      color: #121216;
-      border: none;
-      padding: 14px 28px;
-      font-size: 1.1rem;
-      font-weight: bold;
-      border-radius: 50px;
-      cursor: pointer;
-      box-shadow: 0 4px 15px rgba(255, 215, 0, 0.3);
-      transition: transform 0.2s, box-shadow 0.2s;
-    }
-
-    .shine-btn:hover {
-      transform: scale(1.05);
-      box-shadow: 0 6px 25px rgba(255, 215, 0, 0.6);
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      line-height: 1.05;
+      text-shadow: 0 0 25px rgba(255, 215, 0, 0.6), 4px 4px 0px #000;
     }
 
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 20px;
-      max-width: 1000px;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 22px;
+      max-width: 1100px;
       margin: 0 auto;
     }
 
     .card {
       background: #1e1e24;
-      border: 1px solid #333;
-      border-radius: 16px;
-      padding: 25px 15px;
+      border: 2px solid #333;
+      border-radius: 18px;
+      padding: 15px;
       transition: transform 0.3s, border-color 0.3s;
-      position: relative;
       overflow: hidden;
     }
 
     .card:hover {
-      transform: translateY(-8px);
+      transform: translateY(-8px) scale(1.02);
       border-color: #ffd700;
     }
 
-    .bald-avatar {
-      width: 90px;
-      height: 90px;
-      background: radial-gradient(circle at 30% 30%, #ffe0bd, #d29b6e);
-      border-radius: 50% 50% 45% 45%;
-      margin: 0 auto 15px;
-      position: relative;
-      box-shadow: inset -8px -8px 15px rgba(0,0,0,0.3), 0 0 20px rgba(255, 255, 255, 0.2);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 2.2rem;
-    }
-
-    /* Shiny glare on the bald head */
-    .bald-avatar::after {
-      content: '';
-      position: absolute;
-      top: 12px;
-      left: 20px;
-      width: 22px;
-      height: 12px;
-      background: rgba(255, 255, 255, 0.75);
-      border-radius: 50%;
-      transform: rotate(-25deg);
-    }
-
-    .card h3 {
-      font-size: 1.3rem;
-      margin-bottom: 6px;
-      color: #fff;
-    }
-
-    .card span {
-      font-size: 0.9rem;
-      color: #ffd700;
+    .bald-photo {
+      width: 100%;
+      height: 240px;
+      border-radius: 12px;
+      object-fit: cover;
+      border: 2px solid #ffd700;
       display: block;
-      margin-bottom: 10px;
-    }
-
-    .card p {
-      font-size: 0.9rem;
-      color: #aaa;
-    }
-
-    /* Flash effect when clicking the button */
-    .flash {
-      animation: headShine 0.6s ease;
-    }
-
-    @keyframes headShine {
-      0% { filter: brightness(1); }
-      50% { filter: brightness(2.2); }
-      100% { filter: brightness(1); }
     }
   </style>
 </head>
 <body>
 
   <header>
-    <h1>✨ Para Sa Mga Kalbo ✨</h1>
-    <p class="subtitle">Zero hair. Maximum aerodynamics. 100% pure power.</p>
-    <button class="shine-btn" onclick="polishHeads()">✨ Polish All Heads ✨</button>
+    <h1>ALLEN KALBO<br>ALLEN KALBO</h1>
   </header>
 
-  <main class="grid" id="baldGrid">
+  <main class="grid">
     <div class="card">
-      <div class="bald-avatar">🪨</div>
-      <h3>Dwayne "The Rock"</h3>
-      <span>Action Legend</span>
-      <p>Can smell what you're cooking from miles away.</p>
+      <img src="random%20baldguy1.png" alt="Allen Kalbo 1" class="bald-photo">
     </div>
 
     <div class="card">
-      <div class="bald-avatar">👊</div>
-      <h3>Saitama</h3>
-      <span>One Punch Man</span>
-      <p>Trained so hard all his hair fell out.</p>
+      <img src="random%20baldguy2.png" alt="Allen Kalbo 2" class="bald-photo">
     </div>
 
     <div class="card">
-      <div class="bald-avatar">🚗</div>
-      <h3>Vin Diesel</h3>
-      <span>Family Man</span>
-      <p>Doesn't need hair when you've got family.</p>
+      <img src="vin%20diesel.png" alt="Vin Diesel 1" class="bald-photo">
     </div>
 
     <div class="card">
-      <div class="bald-avatar">🏀</div>
-      <h3>Michael Jordan</h3>
-      <span>The GOAT</span>
-      <p>Aerodynamic perfection on the court.</p>
+      <img src="vin%20diesel2.png" alt="Vin Diesel 2" class="bald-photo">
     </div>
 
     <div class="card">
-      <div class="bald-avatar">🧹</div>
-      <h3>Mr. Clean</h3>
-      <span>Shine Specialist</span>
-      <p>The original bald icon with a single earring.</p>
+      <img src="vin%20diesel3.png" alt="Vin Diesel 3" class="bald-photo">
     </div>
 
     <div class="card">
-      <div class="bald-avatar">🕵️</div>
-      <h3>Jason Statham</h3>
-      <span>The Transporter</span>
-      <p>Never loses a fight or a hair follicle.</p>
+      <img src="johnny%20sins.png" alt="Bald Legend 1" class="bald-photo">
     </div>
 
     <div class="card">
-      <div class="bald-avatar">🥋</div>
-      <h3>Krillin</h3>
-      <span>Earth's Strongest</span>
-      <p>Six dots on the forehead, zero strands on top.</p>
+      <img src="johnny%20sins2.png" alt="Bald Legend 2" class="bald-photo">
     </div>
 
     <div class="card">
-      <div class="bald-avatar">👑</div>
-      <h3>Allen Kalbo</h3>
-      <span>Founder & CEO</span>
-      <p>The brightest shine in the entire room.</p>
+      <img src="johnny%20sins3.png" alt="Bald Legend 3" class="bald-photo">
     </div>
   </main>
-
-  <script>
-    function polishHeads() {
-      const avatars = document.querySelectorAll('.bald-avatar');
-      avatars.forEach(avatar => {
-        avatar.classList.remove('flash');
-        void avatar.offsetWidth; // triggers reflow to restart animation
-        avatar.classList.add('flash');
-      });
-    }
-  </script>
 
 </body>
 </html>
